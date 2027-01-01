@@ -59,7 +59,7 @@ sudo apt install python3-gi gir1.2-gtk-3.0 python3-requests yt-dlp ffmpeg \
 
 ```bash
 ./build.sh                              # necesita fakeroot + dpkg-deb
-sudo apt install ./ritmo_1.2.0_all.deb  # instala también las dependencias
+sudo apt install ./ritmo_1.2.1_all.deb  # instala también las dependencias
 ```
 
 Queda disponible como `ritmo` en la terminal y como **Ritmo** en el menú de
@@ -88,7 +88,7 @@ python3 ritmo.py   # o directamente desde el repositorio
 
 Ritmo es Python + GTK, tecnología de escritorio Linux: no se puede compilar a
 APK. El equivalente Android es el propio
-[fork de SimpMusic](https://github.com/wilwil186/SimpMusic). En este repo hay
+[fork de SimpMusic](../simpmusic/). En este repo hay
 un APK debug universal ya compilado en [`../simpmusic-apk/`](../simpmusic-apk/),
 y se puede recompilar con `./gradlew androidApp:assembleDebug` en el fork.
 

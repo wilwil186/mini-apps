@@ -46,7 +46,7 @@ de reproducción.
 - Escrito en **Python 3** (`PyGObject` + `yt-dlp` + GStreamer).
 - Empaquetado como `.deb` (`ritmo/build.sh`).
 
-Versión actual: **1.2.0**
+Versión actual: **1.2.1**
 
 ### 📱 simpmusic-apk
 APK **debug universal de Android** del

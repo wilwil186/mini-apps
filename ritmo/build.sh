@@ -4,7 +4,7 @@
 set -e
 
 NAME="ritmo"
-VERSION="1.2.0"
+VERSION="1.2.1"
 ARCH="all"
 DIR="$(cd "$(dirname "$0")" && pwd)"
 BUILD_DIR="$(mktemp -d "/tmp/${NAME}-build-XXXXXX")"
@@ -23,6 +23,8 @@ echo "==> Ajustando permisos…"
 find "$BUILD_DIR" -type d -exec chmod 755 {} +
 find "$BUILD_DIR/usr" -type f -exec chmod 644 {} +
 chmod 755 "$BUILD_DIR/usr/bin/ritmo" "$BUILD_DIR/usr/share/ritmo/ritmo.py"
+chmod 644 "$BUILD_DIR/DEBIAN/control"
+chmod 755 "$BUILD_DIR/DEBIAN/postinst" "$BUILD_DIR/DEBIAN/postrm"
 
 echo "==> Construyendo .deb…"
 fakeroot dpkg-deb --build "$BUILD_DIR" "$OUTPUT"

@@ -35,7 +35,7 @@ import requests  # noqa: E402
 import yt_dlp  # noqa: E402
 
 APP_NAME = "Ritmo"
-VERSION = "1.2.0"
+VERSION = "1.2.1"
 
 DATA_DIR = os.path.join(GLib.get_user_data_dir(), "ritmo")
 DB_PATH = os.path.join(DATA_DIR, "ritmo.db")
@@ -860,7 +860,7 @@ class RitmoApp:
     def _build_ui(self):
         self.win = Gtk.Window(title=APP_NAME)
         self.win.set_default_size(1000, 680)
-        self.win.set_icon_name("multimedia-player")
+        self.win.set_icon_name("ritmo")
         self.win.connect("destroy", self.quit)
 
         header = Gtk.HeaderBar(title=APP_NAME, subtitle="Música de YouTube sin anuncios")
@@ -1518,6 +1518,12 @@ class RitmoApp:
 
 
 def main():
+    # El nombre de programa fija el WM_CLASS de las ventanas de GTK; debe
+    # coincidir con el Icon=/nombre del .desktop para que el escritorio
+    # (GNOME/KDE) asocie bien la ventana con su lanzador y su icono.
+    GLib.set_prgname("ritmo")
+    GLib.set_application_name(APP_NAME)
+    Gtk.Window.set_default_icon_name("ritmo")
     app = RitmoApp()
     app.run()
 
