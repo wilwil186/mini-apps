@@ -11,8 +11,10 @@ packaging — they share no code. Add new apps as sibling directories.
 - `mouse-jiggler/` — Bash daemon that moves the mouse to prevent screen lock/suspend, packaged as `.deb`.
 - `crypto-indicator/` — Python 3 GTK tray indicator showing the CoinGecko Top 20 cryptos.
 - `ritmo/` — Python 3 GTK ad-free YouTube music player inspired by SimpMusic.
+- `simpmusic/` — fork of maxrave-dev/SimpMusic (Kotlin Multiplatform, GPL-3.0). Needs the
+  `simpmusic/core` submodule. Its own `CLAUDE.md` applies inside that folder.
 - `simpmusic-apk/` — prebuilt Android debug APK of the user's SimpMusic fork
-  (`~/Documentos/SimpMusic`, github.com/wilwil186/SimpMusic); not source code,
+  (source in `simpmusic/`); not source code,
   just the artifact + build instructions.
 
 ## mouse-jiggler

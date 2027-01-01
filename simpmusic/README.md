@@ -17,10 +17,8 @@ Este es el **fork personal de [wilwil186](https://github.com/wilwil186)** del pr
 **This fork's builds — click to download:**
 **Builds de este fork — haz clic para descargar:**
 
-- 📦 [**Download SimpMusic-Desktop.deb**](https://github.com/wilwil186/SimpMusic/releases/latest/download/SimpMusic-Desktop.deb)
-- 📱 [**Download SimpMusic-Android.apk**](https://github.com/wilwil186/SimpMusic/releases/latest/download/SimpMusic-Android.apk)
-
-👉 Or browse every file on the [**Releases page**](https://github.com/wilwil186/SimpMusic/releases/latest) · O mira todos los archivos en la [**página de Releases**](https://github.com/wilwil186/SimpMusic/releases/latest)
+- 📱 [**SimpMusic-universal-debug.apk**](../simpmusic-apk/)
+- 📦 Desktop `.deb`: build it from source / compílalo desde el código.
 
 > Looking for the **official** builds (Windows `.msix`, macOS `.dmg`, F-Droid, IzzyOnDroid)? Get those from the upstream project: [maxrave-dev/SimpMusic/releases](https://github.com/maxrave-dev/SimpMusic/releases).
 > ¿Buscas los builds **oficiales** (Windows, macOS, F-Droid, IzzyOnDroid)? Consíguelos en el proyecto original: [maxrave-dev/SimpMusic/releases](https://github.com/maxrave-dev/SimpMusic/releases).

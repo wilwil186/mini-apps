@@ -1,8 +1,8 @@
 # 📱 SimpMusic — APK para Android
 
 `SimpMusic-universal-debug.apk` (~89 MB) es un build **debug universal** del
-[fork de SimpMusic de wilwil186](https://github.com/wilwil186/SimpMusic),
-compilado en local desde `~/Documentos/SimpMusic`. Funciona en cualquier móvil
+[fork de SimpMusic de wilwil186](../simpmusic/),
+compilado en local desde `simpmusic/`. Funciona en cualquier móvil
 Android (arm64, arm32 y x86_64).
 
 Es el «equivalente Android» de [Ritmo](../ritmo/): mismo concepto (YouTube
@@ -21,7 +21,7 @@ nativa de Android.
 ## Recompilar
 
 ```bash
-cd ~/Documentos/SimpMusic
+cd simpmusic
 ANDROID_HOME=$HOME/Android/Sdk ./gradlew :androidApp:assembleDebug
 # APKs en androidApp/build/outputs/apk/debug/
 ```

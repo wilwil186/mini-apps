@@ -50,8 +50,19 @@ Versión actual: **1.2.0**
 
 ### 📱 simpmusic-apk
 APK **debug universal de Android** del
-[fork de SimpMusic](https://github.com/wilwil186/SimpMusic) — el equivalente
+[fork de SimpMusic](simpmusic/) — el equivalente
 Android de Ritmo — listo para instalar en el móvil.
+
+### 🎧 simpmusic
+Mi fork de [SimpMusic](https://github.com/maxrave-dev/SimpMusic), con paquete
+`.deb` para Debian e inicio de sesión desde el navegador. Todo el crédito de la
+app es del proyecto original. Licencia **GPL-3.0** ([LICENSE](simpmusic/LICENSE)).
+
+Usa un submódulo; antes de compilar, ejecuta en la raíz del repositorio:
+
+```bash
+git submodule update --init simpmusic/core
+```
 
 ## Estructura
 
@@ -60,5 +71,6 @@ mini-apps/
 ├── mouse-jiggler/      # Jiggler de ratón con GUI y empaquetado .deb/.rpm
 ├── crypto-indicator/   # Indicador de bandeja con el Top 20 de criptos
 ├── ritmo/              # Reproductor de música de YouTube sin anuncios (.deb)
+├── simpmusic/          # Fork de SimpMusic (Kotlin, Android y escritorio)
 └── simpmusic-apk/      # APK Android compilado del fork de SimpMusic
 ```
